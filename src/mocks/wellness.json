@@ -1,0 +1,62 @@
+{
+  "treatments": [
+    {
+      "id": "botanical-facial",
+      "name": "Botanical Radiance Facial",
+      "durations": "60 / 90 Minutes",
+      "priceFrom": 220,
+      "priceLabel": "From $220"
+    },
+    {
+      "id": "deep-tissue",
+      "name": "Deep Tissue Restoration",
+      "durations": "60 / 90 Minutes",
+      "priceFrom": 200,
+      "priceLabel": "From $200"
+    },
+    {
+      "id": "himalayan-salt",
+      "name": "Himalayan Salt Stone Massage",
+      "durations": "90 Minutes",
+      "priceFrom": 280,
+      "priceLabel": "$280"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "spa",
+      "name": "The Spa",
+      "hours": "Daily: 9:00 AM – 8:00 PM",
+      "icon": "Sparkles",
+      "notes": null
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Studio",
+      "hours": "24 Hours for Hotel Guests",
+      "icon": "Dumbbell",
+      "notes": "Featuring Technogym equipment and Peloton bikes."
+    },
+    {
+      "id": "pool",
+      "name": "Vitality Pool & Sauna",
+      "hours": "Daily: 7:00 AM – 10:00 PM",
+      "icon": "Waves",
+      "notes": null
+    }
+  ],
+  "spaImages": [
+    {
+      "url": "https://storage.googleapis.com/uxpilot-auth.appspot.com/1cd3284cae-c7b0204b08be8a4263f6.png",
+      "alt": "Minimalist luxury spa treatment room, massage table, soft natural light, serene atmosphere"
+    },
+    {
+      "url": "https://storage.googleapis.com/uxpilot-auth.appspot.com/b713101f47-380152152dcd7e12d38b.png",
+      "alt": "Luxury indoor pool, calm water, stone textures, warm ambient lighting"
+    },
+    {
+      "url": "https://storage.googleapis.com/uxpilot-auth.appspot.com/38cdac8a53-3907eb134c899564d588.png",
+      "alt": "Spa relaxation area, comfortable loungers, organic tea setup, peaceful environment"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "check-in-out",
+    "question": "What are the check-in and check-out times?",
+    "answer": "Check-in begins at 3:00 PM, and check-out is by 12:00 PM. We offer early check-in and late check-out upon request, subject to availability."
+  },
+  {
+    "id": "parking",
+    "question": "Is parking available on-site?",
+    "answer": "Yes, we offer secure valet parking for $45 per night with in-and-out privileges. Self-parking is also available in a nearby affiliated garage."
+  },
+  {
+    "id": "dietary",
+    "question": "Do you accommodate dietary restrictions in your restaurants?",
+    "answer": "Absolutely. Our culinary team is well-versed in accommodating various dietary needs, including vegan, gluten-free, and specific allergies. Please inform us prior to your arrival."
+  },
+  {
+    "id": "pets",
+    "question": "Is The Aura pet-friendly?",
+    "answer": "We welcome well-behaved dogs up to 25 lbs at a pet fee of $75 per night. Please inform us at booking. Cats and other animals are not accommodated."
+  },
+  {
+    "id": "cancellation",
+    "question": "What is your cancellation policy?",
+    "answer": "Reservations may be cancelled without penalty up to 48 hours prior to arrival. Cancellations within 48 hours will be charged one night's room rate."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "lumina",
+    "name": "Lumina",
+    "subtitle": "Signature Restaurant",
+    "type": "restaurant",
+    "description": "Guided by the seasons, Lumina offers a refined approach to contemporary American cuisine. Our executive chef crafts tasting menus that celebrate local purveyors, served in an atmosphere of quiet elegance with sweeping city views.",
+    "hours": "Dinner: Tue – Sun, 5:30 PM – 10:00 PM",
+    "dressCode": "Smart Elegant",
+    "imageUrl": "https://storage.googleapis.com/uxpilot-auth.appspot.com/09e5fa0a91-9d7238d24481566ff463.png",
+    "imageAlt": "Luxury minimalist restaurant interior, warm lighting, elegant tables, fine dining atmosphere",
+    "ctaLabel": "Reserve a Table"
+  },
+  {
+    "id": "obsidian-room",
+    "name": "The Obsidian Room",
+    "subtitle": "Bar & Lounge",
+    "type": "bar",
+    "description": "A sultry enclave for rare spirits, artisanal cocktails, and light bites. The perfect prelude or finale to your evening.",
+    "hours": null,
+    "dressCode": null,
+    "imageUrl": "https://storage.googleapis.com/uxpilot-auth.appspot.com/54304e547f-bd26aa55ed57da536866.png",
+    "imageAlt": "Sophisticated hotel cocktail bar, moody lighting, leather seating, premium spirits",
+    "ctaLabel": "Discover More"
+  },
+  {
+    "id": "in-room-culinary",
+    "name": "In-Room Culinary",
+    "subtitle": "Private Dining",
+    "type": "room-service",
+    "description": "Enjoy our signature culinary offerings from the comfort and privacy of your suite, available 24 hours a day.",
+    "hours": "Available 24 hours",
+    "dressCode": null,
+    "imageUrl": "https://storage.googleapis.com/uxpilot-auth.appspot.com/7e787a069e-772eae9533f9836c3191.png",
+    "imageAlt": "Luxury hotel breakfast in bed, elegant tray, crisp white sheets, morning light",
+    "ctaLabel": "View Menu"
+  }
+]
