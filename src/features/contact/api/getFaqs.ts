@@ -2,7 +2,9 @@ import { FaqsResponseSchema } from "@/lib/schemas/contact.schema";
 import type { FaqItem } from "@/lib/schemas/contact.schema";
 import { apiClient } from "@/lib/api-client";
 
-const USE_MOCKS = process.env.NEXT_PUBLIC_USE_MOCKS === "true";
+const USE_MOCKS =
+  process.env.NEXT_PUBLIC_USE_MOCKS === "true" ||
+  !process.env.NEXT_PUBLIC_API_BASE_URL;
 
 export async function getFaqs(): Promise<FaqItem[]> {
   if (USE_MOCKS) {
